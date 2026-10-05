@@ -40,6 +40,7 @@ This wiki documents the shipped application. Where a requested capability is not
 | [[FastFlags]] | Engine flags, built-in presets and the raw flag editor |
 | [[Global-Basic-Settings]] | In-game graphics, framerate cap, UI and sensitivity |
 | [[Integrations]] | Discord Rich Presence, server location, custom integrations |
+| [[About]] | Version, licences, contributors, supporters and translators |
 
 ## Saiyan & feature tools
 
