@@ -42,6 +42,21 @@ This wiki documents the shipped application. Where a requested capability is not
 | [[Integrations]] | Discord Rich Presence, server location, custom integrations |
 | [[About]] | Version, licences, contributors, supporters and translators |
 
+## Common questions
+
+These are the pages the launcher links to directly from its settings.
+
+| Page | What it covers |
+| --- | --- |
+| [[Account-Access]] | What GokuTrap can and cannot do with your Roblox account |
+| [[What-is-activity-tracking]] | Activity tracking, server location querying, desktop app behaviour, Discord Rich Presence |
+| [[A-guide-to-FastFlags]] | Presets, the allowlist, and DPI scaling fixes |
+| [[Adding-custom-mods]] | Supplying your own client files |
+| [[Using-Roblox-icons-for-your-shortcuts]] | Extracting and applying icons |
+| [[Information-on-Roblox-app-localisation]] | Interface language vs Roblox language |
+| [[Discord-Rich-Presence-does-not-work]] | Troubleshooting Discord integration |
+| [[Roblox-crashes-or-does-not-launch]] | When Roblox will not start |
+
 ## Saiyan & feature tools
 
 Seven optional tools, all **off by default** and all reversible. See [[Feature-Tools-Overview]] for the shared rules that govern them.

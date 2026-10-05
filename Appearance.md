@@ -45,6 +45,18 @@ GokuTrap, GokuTrap (Alt), 2008, 2011, Early 2015, Late 2015, 2017, 2019, 2022, a
 
 To use a custom icon, select **Custom** and then point **Custom Icon** at your `.ico` file. The file must be a genuine multi-resolution icon; a single-image file renamed to `.ico` will not work.
 
+### Custom icons
+
+A custom icon must be a real **multi-size `.ico`** containing sizes **16 px, 24 px, 32 px, 48 px, 64 px and 128 px**.
+
+1. Select **Custom** under **Bootstrapper Icon**.
+2. Set **Custom Icon** to your file.
+3. Press **Preview** to check it before launching.
+
+Why the sizes matter: GokuTrap selects the icon frame that best matches the size it is drawn at, rather than whichever frame the file happens to store first. A file containing only one small size will be stretched and look blurry.
+
+To extract GokuTrap's bundled icons for your own use, see [[Using-Roblox-icons-for-your-shortcuts]].
+
 ## Customisation
 
 The **Customisation** section lets you browse and delete **custom themes** — your own XML-authored bootstrapper designs. See [[Bootstrapper-Styles#Custom styles]].
