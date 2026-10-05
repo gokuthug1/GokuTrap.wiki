@@ -1,0 +1,3 @@
+# GokuTrap Wiki
+
+Initializing.
